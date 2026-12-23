@@ -1,0 +1,7 @@
+node_modules/
+backend/target/
+mobile/.expo/
+*.log
+.DS_Store
+.idea/
+.vscode/
