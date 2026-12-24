@@ -1,4 +1,4 @@
-# Tarea 4 — Integración Full-Stack IoT (Arduino + Spring Boot + React Native)
+# Integración Full-Stack IoT (Arduino + Spring Boot + React Native)
 
 Proyecto basado en el plan de clase: **Desarrollo de Aplicaciones Móviles y Web con Arduino**.  
 Arquitectura: `SimulIDE (Arduino) <-> Puerto Serial <-> Spring Boot (API REST) <-> React Native (Expo)`.
